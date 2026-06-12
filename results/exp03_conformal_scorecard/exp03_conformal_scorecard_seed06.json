@@ -1,0 +1,68 @@
+{
+  "experiment": "exp03_conformal_scorecard",
+  "git_commit": null,
+  "timestamp": "2026-06-12T17:43:27+00:00",
+  "config": {
+    "seed": 6,
+    "task": "biomass",
+    "alpha": 0.1
+  },
+  "records": [
+    {
+      "split": "random",
+      "stratification": "global",
+      "coverage": 0.8999123959702147,
+      "mean_width": 138.3624293676872,
+      "median_width": 138.21547705204168
+    },
+    {
+      "split": "random",
+      "stratification": "density",
+      "coverage": 0.906263688129654,
+      "mean_width": 142.43867490004467,
+      "median_width": 143.37716585103408
+    },
+    {
+      "split": "random",
+      "stratification": "cross4",
+      "coverage": 0.9077967586508977,
+      "mean_width": 142.5642327219186,
+      "median_width": 134.1684045060519
+    },
+    {
+      "split": "random",
+      "stratification": "boot_AE",
+      "coverage": 0.9040735873850198,
+      "mean_width": 141.48329697889585,
+      "median_width": 132.72001302953896
+    },
+    {
+      "split": "spatial",
+      "stratification": "global",
+      "coverage": 0.9012264564169952,
+      "mean_width": 158.65594131576836,
+      "median_width": 158.88916668608093
+    },
+    {
+      "split": "spatial",
+      "stratification": "density",
+      "coverage": 0.9113009198423128,
+      "mean_width": 164.3226144591858,
+      "median_width": 163.93208474456293
+    },
+    {
+      "split": "spatial",
+      "stratification": "cross4",
+      "coverage": 0.9108628996933859,
+      "mean_width": 163.8185891826607,
+      "median_width": 164.0480312432125
+    },
+    {
+      "split": "spatial",
+      "stratification": "boot_AE",
+      "coverage": 0.9097678493210688,
+      "mean_width": 162.90496363115827,
+      "median_width": 153.85444062352343
+    }
+  ]
+}

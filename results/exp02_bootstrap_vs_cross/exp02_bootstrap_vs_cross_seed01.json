@@ -1,0 +1,192 @@
+{
+  "experiment": "exp02_bootstrap_vs_cross",
+  "git_commit": null,
+  "timestamp": "2026-06-12T17:50:39+00:00",
+  "config": {
+    "seed": 1,
+    "task": "land_cover",
+    "probe": "linear"
+  },
+  "records": [
+    {
+      "task": "reg",
+      "cv": "random",
+      "ensemble": "cross-4",
+      "rho_bar": 0.5624383878700326,
+      "corr_D_R": 0.19656784090382148,
+      "ause": 0.7264740751981288,
+      "partial_D_R_density": 0.037509172280229285
+    },
+    {
+      "task": "reg",
+      "cv": "random",
+      "ensemble": "cross-2(AE,Te)",
+      "rho_bar": 0.6635722254701905,
+      "corr_D_R": 0.23006270109015342,
+      "ause": 0.7691466450158504,
+      "partial_D_R_density": 0.14791994263493483
+    },
+    {
+      "task": "reg",
+      "cv": "random",
+      "ensemble": "boot-AE",
+      "rho_bar": 0.986830470710414,
+      "corr_D_R": 0.4007816216281797,
+      "ause": 0.5500726827351983,
+      "partial_D_R_density": 0.3186453789183827
+    },
+    {
+      "task": "reg",
+      "cv": "random",
+      "ensemble": "subspace-AE",
+      "rho_bar": 0.7790329662998967,
+      "corr_D_R": 0.3396973895222504,
+      "ause": 0.6393961046258118,
+      "partial_D_R_density": 0.24638485634384255
+    },
+    {
+      "task": "reg",
+      "cv": "random",
+      "ensemble": "boot-concat4",
+      "rho_bar": 0.8345359260447296,
+      "corr_D_R": 0.2884601719631531,
+      "ause": 0.6558187330803988,
+      "partial_D_R_density": 0.15591179682382392
+    },
+    {
+      "task": "reg",
+      "cv": "grid",
+      "ensemble": "cross-4",
+      "rho_bar": 0.5390515618475255,
+      "corr_D_R": 0.14293724939877353,
+      "ause": 0.7779938677861666,
+      "partial_D_R_density": 0.038356625094651084
+    },
+    {
+      "task": "reg",
+      "cv": "grid",
+      "ensemble": "cross-2(AE,Te)",
+      "rho_bar": 0.6588768870824846,
+      "corr_D_R": 0.20755339817984061,
+      "ause": 0.791533295980085,
+      "partial_D_R_density": 0.14836042041816974
+    },
+    {
+      "task": "reg",
+      "cv": "grid",
+      "ensemble": "boot-AE",
+      "rho_bar": 0.9863407926003609,
+      "corr_D_R": 0.39406490245199827,
+      "ause": 0.5572577418851494,
+      "partial_D_R_density": 0.33815760489919555
+    },
+    {
+      "task": "reg",
+      "cv": "grid",
+      "ensemble": "subspace-AE",
+      "rho_bar": 0.77771931566304,
+      "corr_D_R": 0.32709554332702717,
+      "ause": 0.6480745546187985,
+      "partial_D_R_density": 0.26197956812535783
+    },
+    {
+      "task": "reg",
+      "cv": "grid",
+      "ensemble": "boot-concat4",
+      "rho_bar": 0.8097084664503227,
+      "corr_D_R": 0.21001222660169577,
+      "ause": 0.755645653297151,
+      "partial_D_R_density": 0.13683569393802036
+    },
+    {
+      "task": "clf",
+      "cv": "random",
+      "ensemble": "cross-4",
+      "rho_bar": 0.5294077335200207,
+      "corr_D_R": 0.20702241746029607,
+      "ause": 0.6237719991001154,
+      "partial_D_R_density": 0.1970355220115079
+    },
+    {
+      "task": "clf",
+      "cv": "random",
+      "ensemble": "cross-2(AE,Te)",
+      "rho_bar": 0.785106938919797,
+      "corr_D_R": 0.5933633932513427,
+      "ause": 0.36697978705697487,
+      "partial_D_R_density": 0.5902058120821445
+    },
+    {
+      "task": "clf",
+      "cv": "random",
+      "ensemble": "boot-AE",
+      "rho_bar": 0.9631684747542997,
+      "corr_D_R": 0.6587579682532205,
+      "ause": 0.3129703266724839,
+      "partial_D_R_density": 0.6573193143738595
+    },
+    {
+      "task": "clf",
+      "cv": "random",
+      "ensemble": "subspace-AE",
+      "rho_bar": 0.8641938266803473,
+      "corr_D_R": 0.5111156797773366,
+      "ause": 0.436545453631385,
+      "partial_D_R_density": 0.5120246162703253
+    },
+    {
+      "task": "clf",
+      "cv": "random",
+      "ensemble": "boot-concat4",
+      "rho_bar": 0.8239369752660719,
+      "corr_D_R": 0.7899986939098216,
+      "ause": 0.26369918002094894,
+      "partial_D_R_density": 0.7892994773162788
+    },
+    {
+      "task": "clf",
+      "cv": "grid",
+      "ensemble": "cross-4",
+      "rho_bar": 0.4912995681985545,
+      "corr_D_R": 0.1804593796478905,
+      "ause": 0.6689186255113273,
+      "partial_D_R_density": 0.1650779658860863
+    },
+    {
+      "task": "clf",
+      "cv": "grid",
+      "ensemble": "cross-2(AE,Te)",
+      "rho_bar": 0.7780784973051792,
+      "corr_D_R": 0.5769912834345163,
+      "ause": 0.38117763151225287,
+      "partial_D_R_density": 0.5738405744962753
+    },
+    {
+      "task": "clf",
+      "cv": "grid",
+      "ensemble": "boot-AE",
+      "rho_bar": 0.9604205972590009,
+      "corr_D_R": 0.6399101282946461,
+      "ause": 0.3197392991651074,
+      "partial_D_R_density": 0.6379714491971081
+    },
+    {
+      "task": "clf",
+      "cv": "grid",
+      "ensemble": "subspace-AE",
+      "rho_bar": 0.8583859661789782,
+      "corr_D_R": 0.5004095597031457,
+      "ause": 0.4456624680890688,
+      "partial_D_R_density": 0.49995258695682454
+    },
+    {
+      "task": "clf",
+      "cv": "grid",
+      "ensemble": "boot-concat4",
+      "rho_bar": 0.8121033521294667,
+      "corr_D_R": 0.7651461654993971,
+      "ause": 0.29149961605886204,
+      "partial_D_R_density": 0.7638150290769966
+    }
+  ]
+}

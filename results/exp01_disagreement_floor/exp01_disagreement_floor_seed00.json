@@ -1,0 +1,34 @@
+{
+  "experiment": "exp01_disagreement_floor",
+  "git_commit": null,
+  "timestamp": "2026-06-12T17:43:34+00:00",
+  "config": {
+    "seed": 0,
+    "task": "land_cover",
+    "probe": "linear"
+  },
+  "records": [
+    {
+      "cv": "random",
+      "ship_r2": 0.7651656627606637,
+      "ambiguity_gap": 2.9976021664879227e-15,
+      "corr_D_R": 0.19486375309110682,
+      "corr_entropy_R": 0.08656892405041125,
+      "corr_density_R": 0.2878773274098465,
+      "partial_D_R_entropy": 0.24023854799294617,
+      "partial_D_R_all": 0.08326540616974568,
+      "ause_D": 0.7302657033464617
+    },
+    {
+      "cv": "grid",
+      "ship_r2": 0.7379613881054136,
+      "ambiguity_gap": 1.970645868709653e-15,
+      "corr_D_R": 0.1343203964916073,
+      "corr_entropy_R": 0.0603543443261793,
+      "corr_density_R": 0.22643844841442806,
+      "partial_D_R_entropy": 0.17120720178418414,
+      "partial_D_R_all": 0.06816339613281439,
+      "ause_D": 0.7834731766011194
+    }
+  ]
+}
